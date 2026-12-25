@@ -1,0 +1,32 @@
+SOL 145
+CEND
+TITLE = F3 torsion flutter Mach 0.40
+ECHO = NONE
+SPC = 1
+METHOD = 10
+FMETHOD = 100
+DISPLACEMENT(PLOT) = ALL
+BEGIN BULK
+$ matched Mach near 135 m/s
+PARAM,POST,-1
+EIGRL   10              700.0
+INCLUDE '../mesh/wing_medium.bdf'
+$ ---- aerodynamics: flat Doublet-Lattice panel at Z = 0, flow +X, span +Y ----
+AERO    0       100.0   .05     1.225   1       
+PAERO1  1       
+CAERO1  1001    1               10      8                       1
+        0.      0.      0.      .05     0.      .2      0.      .05     
+INCLUDE '../mesh/spline_points.bdf'
+SPLINE1 2001    1001    1001    1080    2       0.      
+$ Mach-k pairs: all run Machs x 16 reduced freqs, k=omega*c/2V, to 5
+MKAERO1 .15     .3      .4      .55     
+        .001    .01     .03     .06     .1      .15     .2      .3      
+MKAERO1 .15     .3      .4      .55     
+        .45     .6      .8      1.0     1.4     2.0     3.0     5.0     
+FLUTTER 100     PK      1       2       3       L       20      
+FLFACT  1       1.0     
+FLFACT  2       .4      
+FLFACT  3       115.0   117.5   120.0   122.5   125.0   127.5   130.0
+        132.5   135.0   137.5   140.0   142.5   145.0   147.5   150.0
+        152.5   155.0   157.5   160.0
+ENDDATA

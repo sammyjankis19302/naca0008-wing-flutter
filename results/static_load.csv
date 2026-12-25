@@ -1,0 +1,4 @@
+quantity,Nastran,check,what the check is
+"lift, N",2.3242,2.3087,panel method: q S Cl
+"tip deflection, mm",8.9645,8.9533,independent finite elements
+"tip twist, deg",0.17451,0.1745,independent finite elements

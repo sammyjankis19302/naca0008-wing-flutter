@@ -1,0 +1,36 @@
+SOL 146
+CEND
+TITLE = NACA0008 frequency response V=80 m/s NO air forces (PARAM,Q=0)
+ECHO = NONE
+SPC = 1
+METHOD = 10
+FREQUENCY = 40
+DLOAD = 50
+SET 1 = 11330,11364,11376,11424
+DISPLACEMENT(SORT1,REAL) = 1
+AEROF = ALL
+BEGIN BULK
+$ NO air forces on the structure: PARAM,Q = 0
+PARAM,POST,-1
+PARAM,MACH,.2351
+PARAM,Q,0.
+EIGRL   10              700.0   
+$ harmonic force of 1 lbf = 4.448 N in +Z at the tip, 0.31 chord
+DAREA   60      11364   3       4.448   
+RLOAD1  50      60                      70      
+TABLED1 70      
+        0.      1.0     2000.0  1.0     ENDT    
+$ 0 to 500 Hz every 1 Hz
+FREQ1   40      0.      1.0     500     
+INCLUDE '../mesh/wing_medium.bdf'
+AERO    0       80.0    .05     1.225   1       
+PAERO1  1       
+CAERO1  1001    1               10      8                       1
+        0.      0.      0.      .05     0.      .2      0.      .05     
+INCLUDE '../mesh/spline_points.bdf'
+SPLINE1 2001    1001    1001    1080    2       0.      
+MKAERO1 .2351   
+        .001    .01     .03     .06     .1      .15     .2      .3      
+MKAERO1 .2351   
+        .45     .6      .8      1.0     1.4     2.0     3.0     5.0     
+ENDDATA

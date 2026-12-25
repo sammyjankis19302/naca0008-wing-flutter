@@ -1,0 +1,10 @@
+quantity,value,unit
+chord,0.05,m
+span,0.2,m
+section area,0.00013618,m^2
+mass,0.031048,kg
+centroid from leading edge,0.41789,chord
+second moment of area I,1.255e-10,m^4
+torsion constant J,5.02e-10,m^4
+bending stiffness EI,0.251,N m^2
+torsion stiffness GJ,0.37185,N m^2

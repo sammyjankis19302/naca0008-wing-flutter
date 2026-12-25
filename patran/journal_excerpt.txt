@@ -1,0 +1,133 @@
+Excerpt from Patran's own journal of the session on 9 December 2026 (Patran 2024.1, FlightLoads).
+Patran writes every action down as a command. Kept here: the commands that build the flutter model,
+in order, with the messages Patran gave on the way. Left out: camera moves, the translator's settings, and
+the names of the computer and its folders.
+
+nastran_input_import( "<folder>\M0_modal_medium.bdf", "default_group", 11, [TRUE,  @
+TRUE, TRUE, TRUE, TRUE, TRUE, TRUE, TRUE, FALSE, TRUE, TRUE], [0, 0, 0, 0, 0,  @
+0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [-2000000000,  @
+-2000000000, -2000000000, -2000000000, -2000000000, -2000000000, -2000000000,  @
+-2000000000, 0, 0, 0] )
+$# 11625 Nodes written to database.
+$# 1 Materials written to database.
+$# 2304 Elements written to database.
+$# 1 Property Sets written to database.
+uil_pref_analysis.set_analysis_preference( "MSC.Nastran", "Aeroelasticity",  @
+".bdf", ".h5", "No Mapping" )
+asm_const_patch_xyz( "1", "<0.05 0.2 0>", "[0 0 0]", "Coord 0",  @
+asm_create_patch_xy_created_ids )
+asm_const_patch_xyz( "2", "<0.05 0.2 0>", "[0 0 0]", "Coord 0",  @
+asm_create_patch_xy_created_ids )
+$# Question in application SGM by application Geometry
+$#     Surface 1 already exists at the specified location to create the next
+$# Patch. Do you wish to create a duplicate Surface?
+$? NO 1000034
+$# Duplicate Patch was not created at users request.
+$# 0 Patches created.
+flds_mod_mng_sup_grp_create( "wingaero", "Flat Plate", [""], TRUE )
+flat_plate_surf_create( "wing", [0., 0., 0.], [0., 0., 0.], 0., 0., 100001, 1, @
+ 0, "None", 0, ["empty"], 11, 9, [0., 0.1, 0.2, 0.30000001, 0.40000001, 0.5,  @
+0.60000002, 0.69999999, 0.80000001, 0.89999998, 1.], [0., 0.125, 0.25, 0.375,  @
+0.5, 0.625, 0.75, 0.875, 1.], FALSE, "Surface 1", 0, TRUE )
+$# Question in application SGM by application Geometry
+$#     Surface 1 already exists at the specified location to create the next
+$# Surface. Do you wish to create a duplicate Surface?
+$? YES 1000034
+$# 1 Surface Created: Surface 2
+$# Group "wing" created.
+$# Property Set "wing" created.
+$# 1 Surface Deleted: Surface 2
+$# Acknowledgement requested from application APP INTERFACES
+$#     The Spline Name [ wingspl ] must be of the form "NAME_ID". The value
+$# of ID becomes the SID on the bulk data entry.
+$? NO 20039
+flds_spline_create( "wingspl_2001", "Infinite Plate", ["General",  @
+"Rigid Attach"], "Node 297:300 309 310 316 317 323 324 330 331 337 338 344" // @
+" 345 351 352 358 359 365 366 372 373 379 380 386 387 393 394 400 401 407 " // @
+"408 414 415 421 422 428 429 435 436 442 443 449 450 456 457 463 464 989 9" // @
+"90 996:1084:4 1459 1460 1466:1554:4 1929 1930 1936:2024:4 2399 2400 2406:" // @
+"2494:4 2869 2870 2876:2964:4 3339 3340 3346:3434:4 3809 3810 3816:3904:4 " // @
+"4279 4280 4286:4374:4 4749 4750 4756:4844:4 5219 5220 5226:5314:4 5689 56" // @
+"90 5696:5784:4 6159 6160 6166:6254:4 6629 6630 6636:6724:4 7099 7100 7106" // @
+":7194:4 7569 7570 7576:7664:4 8039 8040 8046:8134:4 8509 8510 8516:8604:4" // @
+" 8979 8980 8986:9074:4 9449 9450 9456:9544:4 9919 9920 9926:10014:4 10389" // @
+" 10390 10396:10484:4 10859 10860 10866:10954:4 11329 11330 11336:11424:4", [ @
+""], "", ["wing"] )
+$# Error reported from application APP INTERFACES
+$#     The entry for Reference Chord and/or Reference Span is missing or
+$# inaccurate.
+$? NO 6026060
+fields_create_general( "SUPER_GROUP_wingaero", 2, 5, 2, "Real", "Coord 0", "", @
+ 0, 0, 0, 0 )
+fields_create_general_term( "SUPER_GROUP_wingaero", 0, 0, 0, 128,  @
+"0.40000001*0.050000001*0.020000001*Coord 0*3*1.225*Half Model" )
+fields_create( "._lbc_MK_PAIR_mach_mk_m030", "Non-Spatial", 1, "Scalar",  @
+"Real", "", "", "Table", 1, "f", "", "", "", "", "", FALSE, [1., 2., 3., 4.,  @
+5., 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 16., 17., 18., 19., 20.,  @
+21., 22., 23., 24., 25., 26., 27., 28.], [0.], [0.], [[[0.30000001]][[ @
+0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[ @
+0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[ @
+0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[ @
+0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[ @
+0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[0.30000001]][[ @
+0.30000001]][[0.30000001]]] )
+fields_create( "._lbc_MK_PAIR_freq_mk_m030", "Non-Spatial", 1, "Scalar",  @
+"Real", "", "", "Table", 1, "f", "", "", "", "", "", FALSE, [1., 2., 3., 4.,  @
+5., 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 16., 17., 18., 19., 20.,  @
+21., 22., 23., 24., 25., 26., 27., 28.], [0.], [0.], [[[0.0099999998]][[ @
+0.035789475]][[0.061578952]][[0.087368414]][[0.1131579]][[0.13894738]][[ @
+0.16473684]][[0.19052632]][[0.21631581]][[0.24210528]][[0.26789474]][[ @
+0.29368421]][[0.31947365]][[0.34526315]][[0.37105262]][[0.39684212]][[ @
+0.42263159]][[0.44842103]][[0.47421053]][[0.5]][[0.60000002]][[1.2285714]][[ @
+1.8571429]][[2.4857144]][[3.1142859]][[3.7428575]][[4.3714285]][[5.]]] )
+$# Error reported from application APP INTERFACES
+$#     Duplicate MK Pair set name encountered.
+$? NO 6026011
+$# Error reported from application APP INTERFACES
+$#     The MK Pair set name is missing.  Please enter a unique name.
+$? NO 6026010
+fields_create_general( "STRUCT_MODEL_-1", 2, 5, 2, "Real", "Coord 0", "", 0,  @
+0, 0, 0 )
+fields_create_general_term( "STRUCT_MODEL_-1", 0, 0, 0, 250,  @
+"TRUE**FALSE*Lumped*1.*TRUE**FALSE*TRUE*20.*TRUE*1.*TRUE" )
+fields_create( "._lbc_DENSITY_RATIO_dens_1", "Non-Spatial", 1, "Scalar",  @
+"Real", "", "", "Table", 1, "f", "", "", "", "", "", FALSE, [1.], [0.], [0.],  @
+[[[1.]]] )
+fields_create( "._lbc_PK_VELOCITY_vel_1", "Non-Spatial", 1, "Scalar", "Real",  @
+"", "", "Table", 1, "f", "", "", "", "", "", FALSE, [1., 2., 3., 4., 5., 6.,  @
+7., 8., 9., 10., 11., 12., 13., 14., 15., 16., 17., 18., 19.], [0.], [0.], [[[ @
+80.]][[82.5]][[85.]][[87.5]][[90.]][[92.5]][[95.]][[97.5]][[100.]][[102.5]][[ @
+105.]][[107.5]][[110.]][[112.5]][[115.]][[117.5]][[120.]][[122.5]][[125.]]] )
+fields_create( "._lbc_PK_VECTOR_vel_1", "Non-Spatial", 1, "Scalar", "Real", "" @
+, "", "Table", 1, "f", "", "", "", "", "", FALSE, [1., 2., 3., 4., 5., 6., 7., @
+ 8., 9., 10., 11., 12., 13., 14., 15., 16., 17., 18., 19.], [0.], [0.], [[[1.] @
+][[1.]][[1.]][[1.]][[1.]][[1.]][[1.]][[1.]][[2.]][[1.]][[1.]][[1.]][[1.]][[1.] @
+][[1.]][[1.]][[1.]][[1.]][[1.]]] )
+mscnastran_subcase.create( "145", "flut_m030", "" )
+mscnastran_subcase.create_char_param( "XZ SYMMETRY", "Symmetric" )
+mscnastran_subcase.create_char_param( "XY SYMMETRY", "Asymmetric" )
+mscnastran_subcase.create_char_param( "METHOD", "PK" )
+mscnastran_subcase.create_real_param( "MACH NAME", 0.30000001 )
+mscnastran_subcase.create_real_param( "CONVERGENCE TOLERANCE", 0.001 )
+mscnastran_subcase.create_int_param( "NO OF OUTPUT VALUES", -1 )
+db_create_analysis_step( "flut_m030", "", 1, flds_analysis_flutpara_step_id,  @
+flds_analysis_flutpara_pset_id )
+mscnastran_subcase.create_char_param( "DENSITY RATIO SET", "dens_1" )
+mscnastran_subcase.create_matrix_param( "DENSITY RATIO", 1, 1, [1.] )
+mscnastran_subcase.create_char_param( "VELOCITY SET", "vel_1" )
+mscnastran_subcase.create_matrix_param( "VELOCITY", 19, 1, [80., 82.5, 85.,  @
+87.5, 90., 92.5, 95., 97.5, 100., 102.5, 105., 107.5, 110., 112.5, 115.,  @
+117.5, 120., 122.5, 125.] )
+mscnastran_subcase.create_matrix_param( "VECTOR", 19, 1, [1., 1., 1., 1., 1.,  @
+1., 1., 1., 2., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1.] )
+mscnastran_subcase.create_int_param( "TOTAL VALUES", 19 )
+mscnastran_subcase.create_char_param( "LOAD CASE", "Untitled.SC1" )
+mscnastran_subcase.create_char_param( "MACH PAIRS", "mk_m030" )
+mscnastran_subcase.create_char_param( "CONSTRAINT FORCES", "1" )
+mscnastran_subcase.create_char_param( "CONSTRAINT FORCES 1",  @
+"SPCFORCES(SORT1,REAL)=0" )
+mscnastran_subcase.create_char_param( "EIGENVECTORS", "1" )
+mscnastran_subcase.create_char_param( "EIGENVECTORS 1", "VECTOR(SORT1,REAL)=0" )
+mscnastran_subcase.create_char_param( "SUBCASE WRITE", "ON" )
+mscnastran_subcase.create_int_param( "SUBCASE INPUT 0", 0 )
+analysis_submit_2( "MSC.Nastran", "flutter_gui" )

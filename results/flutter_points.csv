@@ -1,0 +1,11 @@
+run,deck_mach,event,V_mps,f_Hz,k,true_mach
+matched-Mach runs,0.3,flutter,102.02,121.65,0.18733,0.29981
+matched-Mach runs,0.4,stable again,130.61,112.58,0.13539,0.38382
+matched-Mach runs,0.4,flutter,135.33,76.667,0.088965,0.39768
+"baseline: 10 x 8 boxes, 7 modes",0.3,flutter,102.02,121.65,0.18733,0.29981
+the same model built by hand in Patran,0.3,flutter,102.02,121.65,0.18733,0.29981
+12 modes instead of 7,0.3,flutter,102.02,121.65,0.18734,0.29979
+20 x 12 boxes instead of 10 x 8,0.3,flutter,102.41,121.78,0.18679,0.30094
+structural damping g = 0.02,0.3,flutter,104.72,120.72,0.18108,0.30774
+structural damping g = 0.02,0.3,stable again,129.41,112.59,0.13665,0.38029
+structural damping g = 0.02,0.3,flutter,137.18,77.068,0.088286,0.4031

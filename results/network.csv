@@ -1,0 +1,22 @@
+part,model,quantity,value
+steady,network,weights,49272
+steady,network,Cp rms error,0.009828
+steady,network,normal force rms error,0.003103
+steady,reduced order,weights,21043
+steady,reduced order,pressure shapes,19
+steady,reduced order,Cp rms error,0.01533
+steady,reduced order,"Cp rms error, best possible",0.001491
+steady,reduced order,normal force rms error,0.008809
+unsteady,network,weights,18848
+unsteady,network,"lift error, mean %",0.5073
+unsteady,network,"lift error, worst %",1.222
+unsteady,reduced order,weights,8838
+unsteady,reduced order,"lift error, mean %",1.628
+unsteady,reduced order,"lift error, worst %",10.63
+panel method,NACA 0008,lift slope per rad,6.691
+panel method,NACA 0012,lift slope per rad,6.9
+panel method,NACA 2412,lift slope per rad,6.892
+vortex method,pitch,"worst lift error for k <= 0.3, %",1.466
+vortex method,heave,"worst lift error for k <= 0.3, %",1.553
+vortex method,pitch,"worst lift error for k <= 1.5, %",5.078
+vortex method,heave,"worst lift error for k <= 1.5, %",6.098

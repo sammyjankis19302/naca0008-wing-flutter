@@ -1,0 +1,8 @@
+mode,share,phase_deg
+first bending,0.3272,170.1
+second bending,1,0
+first torsion,0.2682,-33.23
+chordwise bending,1.349e-06,-34.54
+third bending,0.002523,-11.42
+second torsion,0.002435,20.95
+fourth bending,0.001628,152.5

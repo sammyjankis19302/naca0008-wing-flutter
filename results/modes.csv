@@ -1,0 +1,8 @@
+mode,name,coarse_Hz,medium_Hz,fine_Hz,independent_Hz,beam_theory_Hz
+1,first bending,17.997,18.061,18.055,18.075,17.789
+2,second bending,111.69,112.14,112.11,112.28,111.48
+3,first torsion,167.76,170.09,170.43,170.77,165.39
+4,chordwise bending,211.8,211.39,211.14,211.42,
+5,third bending,308.59,310,309.96,310.74,
+6,second torsion,504.89,512.06,513.12,514.22,
+7,fourth bending,591.74,594.9,594.98,597.38,

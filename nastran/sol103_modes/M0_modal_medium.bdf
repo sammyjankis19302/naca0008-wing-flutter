@@ -1,0 +1,11 @@
+SOL 103
+CEND
+TITLE = NACA0008 modal medium 24x4x24
+SPC = 1
+METHOD = 10
+DISPLACEMENT(PLOT) = ALL
+BEGIN BULK
+PARAM,POST,-1
+EIGRL   10                      10      
+INCLUDE '../mesh/wing_medium.bdf'
+ENDDATA

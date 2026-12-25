@@ -1,0 +1,31 @@
+SOL 145
+CEND
+TITLE = F1 low speed 20-90 m/s Mach 0.15
+ECHO = NONE
+SPC = 1
+METHOD = 10
+FMETHOD = 100
+DISPLACEMENT(PLOT) = ALL
+BEGIN BULK
+$ damping at low speed, 20 to 90 m/s
+PARAM,POST,-1
+EIGRL   10              700.0
+INCLUDE '../mesh/wing_medium.bdf'
+$ ---- aerodynamics: flat Doublet-Lattice panel at Z = 0, flow +X, span +Y ----
+AERO    0       100.0   .05     1.225   1       
+PAERO1  1       
+CAERO1  1001    1               10      8                       1
+        0.      0.      0.      .05     0.      .2      0.      .05     
+INCLUDE '../mesh/spline_points.bdf'
+SPLINE1 2001    1001    1001    1080    2       0.      
+$ Mach-k pairs: all run Machs x 16 reduced freqs, k=omega*c/2V, to 5
+MKAERO1 .15     .3      .4      .55     
+        .001    .01     .03     .06     .1      .15     .2      .3      
+MKAERO1 .15     .3      .4      .55     
+        .45     .6      .8      1.0     1.4     2.0     3.0     5.0     
+FLUTTER 100     PK      1       2       3       L       20      
+FLFACT  1       1.0     
+FLFACT  2       .15     
+FLFACT  3       20.0    25.0    30.0    35.0    40.0    45.0    50.0
+        55.0    60.0    65.0    70.0    75.0    80.0    85.0    90.0
+ENDDATA

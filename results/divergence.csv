@@ -1,0 +1,16 @@
+wing,divergence_mps
+"textbook formula, rigid sections",144.31
+"strip theory, rigid sections",141.13
+"doublet lattice, sections kept straight",159.24
+"doublet lattice, the wing as it is, Mach 0 to 0.7",none
+"independent finite elements, coarse mesh, Poisson's ratio 0",163.41
+"independent finite elements, coarse mesh, Poisson's ratio 0.05",166.47
+"independent finite elements, coarse mesh, Poisson's ratio 0.1",170.29
+"independent finite elements, coarse mesh, Poisson's ratio 0.15",175.43
+"independent finite elements, coarse mesh, Poisson's ratio 0.2",183.53
+"independent finite elements, coarse mesh, Poisson's ratio 0.225",190.97
+"independent finite elements, coarse mesh, Poisson's ratio 0.2375",198.86
+"independent finite elements, coarse mesh, Poisson's ratio 0.2406",205.79
+"independent finite elements, coarse mesh, Poisson's ratio 0.2437",none
+"independent finite elements, coarse mesh, Poisson's ratio 0.25",none
+"independent finite elements, coarse mesh, Poisson's ratio 0.35",none

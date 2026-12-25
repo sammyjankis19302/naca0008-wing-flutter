@@ -1,0 +1,20 @@
+method,event,V_mps,f_Hz
+Nastran SOL 145,flutter,102.02,121.65
+Nastran SOL 145,stable again,130.61,112.58
+Nastran SOL 145,flutter,135.33,76.667
+"independent solver, its own modes",flutter,101.83,122.02
+"independent solver, its own modes",stable again,131.93,112.48
+"independent solver, its own modes",flutter,135.83,76.986
+"independent solver, its own modes, 20 x 12 boxes",flutter,102.34,122.06
+"independent solver, its own modes, 20 x 12 boxes",stable again,134.69,112.91
+"independent solver, its own modes, 20 x 12 boxes",flutter,137.96,74.335
+"independent aerodynamics, Nastran's modes",flutter,101.54,121.83
+"independent aerodynamics, Nastran's modes",stable again,131.71,112.3
+"independent aerodynamics, Nastran's modes",flutter,135.69,76.896
+"independent aerodynamics, Nastran's modes, sections kept straight",flutter,99.054,122.12
+"independent aerodynamics, Nastran's modes, sections kept straight",flutter,138.67,77.199
+"independent aerodynamics, Nastran's modes, sections kept straight",stable again,140.97,106.28
+"independent aerodynamics, Nastran's second bending and torsion only",flutter,103.03,119.31
+"independent aerodynamics, Nastran's second bending and torsion only",stable again,128.29,113.9
+"strip theory, first bending and torsion only",flutter,117.36,75.861
+"strip theory, 7 modes",flutter,120.03,78.604

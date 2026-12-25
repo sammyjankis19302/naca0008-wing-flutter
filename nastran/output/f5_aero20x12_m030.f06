@@ -1,0 +1,780 @@
+1                                                                          DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     2
+
+0        N A S T R A N    E X E C U T I V E    C O N T R O L    E C H O
+0
+
+
+     SOL 145
+     CEND
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     3
+
+0
+0                                        C A S E    C O N T R O L    E C H O
+                 COMMAND
+                 COUNT
+                  1      TITLE = F5 AERO PANEL CHECK 20X12 MACH 0.30
+                  2      ECHO = NONE
+                  3      SPC = 1
+                  4      METHOD = 10
+                  5      FMETHOD = 100
+                  6      DISPLACEMENT(PLOT) = ALL
+                  7      BEGIN BULK
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     4
+
+0
+                                        M O D E L   S U M M A R Y          BULK = 0
+                                   ENTRY NAME        NUMBER OF ENTRIES
+                                   ----------        -----------------
+                                         AERO                        1
+                                       CAERO1                        1
+                                        CHEXA                     2304
+                                        EIGRL                        1
+                                       FLFACT                        3
+                                      FLUTTER                        1
+                                         GRID                    11625
+                                         MAT1                        1
+                                      MKAERO1                        2
+                                       PAERO1                        1
+                                        PARAM                        1
+                                       PSOLID                        1
+                                         SET1                        1
+                                         SPC1                        1
+                                      SPLINE1                        1
+
+ ^^^
+ ^^^ >>> IFP OPERATIONS COMPLETE <<<
+ ^^^
+ *** USER INFORMATION MESSAGE 4109 (OUTPX2)
+     THE LABEL IS XXXXXXXX FOR FORTRAN UNIT    12
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =          7 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          8 RECORDS.)
+                (TOTAL DATA WRITTEN FOR LABEL =         17 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK GEOM1X   WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR GEOM168, TRL =
+                    101                 0                 0                 8                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS GEOM1
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =       93003 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =       93034 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK GEOM2X   WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR GEOM201, TRL =
+                    102                 0                 0                 0                 0               128                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS GEOM2
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =       50691 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =       50722 WORDS.)
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     5
+
+0
+0
+
+
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK GEOM4X   WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR GEOM4705, TRL =
+                    104                 0                 0                 0                64                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS GEOM4
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =         352 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =         383 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK EPTX     WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR EPT01, TRL =
+                    105                 0               256                 0                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS EPT
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =          10 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =          41 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK MPTS     WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR MPTS, TRL =
+                    101             32768                 0                 0                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS MPT
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =          15 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =          46 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK DYNAMICS WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR DYNAMICS, TRL =
+                    103               256                 0                 0                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS DYNAMICS
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =          30 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          20 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =          61 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK EDTS     WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR EDTS, TRL =
+                    105                 0                 7             42624                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS EDT
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =         630 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          55 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =         823 WORDS.)
+ *** USER INFORMATION MESSAGE 4114 (OUTPX2)
+     DATA BLOCK CASESO   WRITTEN ON FORTRAN UNIT    12 IN BINARY (LTLEND) FORMAT USING NDDL DESCRIPTION FOR CASES, TRL =
+                    101                 1                 0              1000                 0                 0                 0
+     NAME OF DATA BLOCK WRITTEN ON FORTRAN UNIT IS CASECC
+        (MAXIMUM POSSIBLE FORTRAN RECORD SIZE =      131074 WORDS.)
+     (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =        1000 WORDS.)
+           (NUMBER OF FORTRAN RECORDS WRITTEN =          15 RECORDS.)
+           (TOTAL DATA WRITTEN FOR DATA BLOCK =        1024 WORDS.)
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     6
+
+0
+0
+0
+0
+
+ *** USER INFORMATION MESSAGE 7555 (EHEXGS)
+     FINITE ELEMENT GEOMETRY CHECK RESULTS EXCEED TOLERANCE LEVELS FOR THE FOLLOWING ELEMENTS.  METRIC VALUES THAT EXCEED
+     TEST TOLERANCE LIMITS ARE IDENTIFIED BY ONE OF THE FOLLOWING FLAGS PLACED TO THE RIGHT OF THE METRIC VALUE.
+        "++++" FOR TEST RESULTS EXCEEDING TOLERANCES.  INFORMATIONAL ONLY.  PROBLEM SOLUTION CONTINUES.  (DEFAULT FLAG)
+        "IGNR" FOR TEST RESULTS EXCEEDING TOLERANCES.  INFORMATIONAL ONLY.  PROBLEM SOLUTION CONTINUES.
+        "WARN" FOR TEST RESULTS EXCEEDING TOLERANCES.  INFORMATIONAL ONLY.  PROBLEM SOLUTION CONTINUES.
+        "FAIL" FOR TEST RESULTS EXCEEDING TOLERANCES.  SEVERE ERROR.        PROBLEM SOLUTION TERMINATES.
+     USER ACTION: USE THE GEOMCHECK (EXECUTIVE CONTROL STATEMENT) KEYWORD=VALUE TO CHANGE TOLERANCE VALUES IF DESIRED.
+     A MAXIMUM OF        100 EDGE LENGTH ASPECT RATIO (AR)     TOLERANCE LIMIT VIOLATIONS WILL BE IDENTIFIED BY THE FLAG "++++"
+                             PLACED AFTER THE VALUE METRIC FOR THE TEST.
+     A MAXIMUM OF        100 EDGE NODE POINT LENGTH RATIO (ER) TOLERANCE LIMIT VIOLATIONS WILL BE IDENTIFIED BY THE FLAG "++++"
+                             PLACED AFTER THE VALUE METRIC FOR THE TEST.
+     A MAXIMUM OF        100 EDGE NODE POINT ANGLE LIMIT  (EA) TOLERANCE LIMIT VIOLATIONS WILL BE IDENTIFIED BY THE FLAG "++++"
+                             PLACED AFTER THE VALUE METRIC FOR THE TEST.
+                         ALL NEG/ZERO DET(JACOBIAN) VALUE (DJ) TOLERANCE LIMIT VIOLATIONS WILL BE IDENTIFIED BY THE FLAG "FAIL"
+                             PLACED AFTER THE VALUE METRIC FOR THE TEST.
+                             NEGATIVE DET(J) VALUES INDICATE THAT ONE OR MORE DET(J) SIGN CHANGES HAVE OCCURED FOR THE ELEMENT.
+     A MAXIMUM OF        100 WARPED FACE COEFFICIENT           TOLERANCE LIMIT VIOLATIONS WILL BE IDENTIFIED BY THE FLAG "++++"
+                             PLACED AFTER THE VALUE METRIC FOR THE TEST.
+     USER INFORMATION: THE MAXIMUM MESSAGE COUNT FOR ANY ONE ELEMENT ERROR TEST COULD BE EXCEEDED BY THE
+     CUMULATIVE EFFECT OF ALL THE MESSAGES GENERATED FOR ALL OF THE DIFFERENT TESTS PERFORMED.
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     7
+
+0
+ TEST THRESHOLD VALUES: HEX_AR =   100.00, HEX_EPLR =   0.50, HEX_EPIA =   150.00, HEX_DETJ =     0.00, HEX_WARP =     0.71
+                       (VISUAL FLAGS ARE DISPLAYED AFTER TEST VALUES THAT EXCEED THE TEST THRESHOLDS AS DISCUSSED ABOVE.)
+ ELEMENT    ELEMENT   LONGEST    SHORTEST       ASPECT           EDGE POINT      EDGE POINT      MIN. JACOBIAN     FACE WARP
+  TYPE         ID       EDGE        EDGE         RATIO          LENGTH RATIO         ANGLE        DETERMINANT     COEFFICIENT
+  HEXA            1     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           22     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           23     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           24     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           25     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           46     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           47     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           48     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           49     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA           70     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           71     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           72     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           73     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA           94     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA           95     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           96     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA           97     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          118     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          119     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          120     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          121     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          142     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          143     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          144     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          145     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          166     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          167     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          168     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          169     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          190     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA          191     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          192     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          193     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          214     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          215     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          216     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          217     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          238     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          239     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          240     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          241     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          262     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     8
+
+0
+ TEST THRESHOLD VALUES: HEX_AR =   100.00, HEX_EPLR =   0.50, HEX_EPIA =   150.00, HEX_DETJ =     0.00, HEX_WARP =     0.71
+                       (VISUAL FLAGS ARE DISPLAYED AFTER TEST VALUES THAT EXCEED THE TEST THRESHOLDS AS DISCUSSED ABOVE.)
+ ELEMENT    ELEMENT   LONGEST    SHORTEST       ASPECT           EDGE POINT      EDGE POINT      MIN. JACOBIAN     FACE WARP
+  TYPE         ID       EDGE        EDGE         RATIO          LENGTH RATIO         ANGLE        DETERMINANT     COEFFICIENT
+  HEXA          263     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          264     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          265     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          286     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA          287     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          288     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          289     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          310     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          311     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          312     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          313     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          334     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          335     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          336     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          337     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          358     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          359     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          360     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          361     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          382     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA          383     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          384     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          385     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          406     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          407     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          408     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          409     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          430     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          431     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          432     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          433     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          454     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          455     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          456     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          457     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          478     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA          479     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          480     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          481     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          502     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          503     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          504     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE     9
+
+0
+ TEST THRESHOLD VALUES: HEX_AR =   100.00, HEX_EPLR =   0.50, HEX_EPIA =   150.00, HEX_DETJ =     0.00, HEX_WARP =     0.71
+                       (VISUAL FLAGS ARE DISPLAYED AFTER TEST VALUES THAT EXCEED THE TEST THRESHOLDS AS DISCUSSED ABOVE.)
+ ELEMENT    ELEMENT   LONGEST    SHORTEST       ASPECT           EDGE POINT      EDGE POINT      MIN. JACOBIAN     FACE WARP
+  TYPE         ID       EDGE        EDGE         RATIO          LENGTH RATIO         ANGLE        DETERMINANT     COEFFICIENT
+  HEXA          505     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          526     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          527     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          528     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          529     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          550     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          551     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          552     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          553     0.01        0.00        166.67 ++++         1.00            179.96            0.00              1.00
+  HEXA          574     0.01        0.00        166.67 ++++         1.00            179.99            0.00              1.00
+  HEXA          575     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          576     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          577     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          598     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          599     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+  HEXA          600     0.01        0.00        166.67 ++++         1.00            180.00            0.00              1.00
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    10
+
+0
+
+ ====================================================================================================================================
+    Solution Summary: Model Element Geometry Check Summary Information:
+
+                            E L E M E N T   G E O M E T R Y   T E S T   R E S U L T S   S U M M A R Y
+                                        TOTAL NUMBER OF TIMES TOLERANCES WERE EXCEEDED
+  ELEMENT        SKEW       ASPECT/     MINIMUM      MAXIMUM    SURFACE/FACE    OFFSET     EDGE POINT   EDGE POINT    JACOBIAN
+    TYPE       ANGLE      TAPER RATIO INTER. ANGLE INTER. ANGLE  WARP FACTOR    RATIO     LENGTH RATIO ANGLE LIMIT  DETERMINANT
+   HEXA          N/A          384          N/A          N/A            0          N/A            0            0            0
+
+         N/A IN THE ABOVE TABLE INDICATES TESTS THAT ARE NOT APPLICABLE TO THE ELEMENT TYPE AND WERE NOT PERFORMED.
+         FOR ALL ELEMENTS WHERE GEOMETRY TEST RESULTS HAVE EXCEEDED TOLERANCES,
+
+         HEXA     ELEMENT ID     1537 PRODUCED LARGEST  ASPECT RATIO     OF     166.67 (TOLERANCE =      100.00).
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    11
+
+0
+ *** USER INFORMATION MESSAGE 7310 (VECPRN)
+     ORIGIN OF SUPERELEMENT OR MODULE BASIC COORDINATE SYSTEM WILL BE USED AS REFERENCE LOCATION.
+     RESULTANTS ABOUT ORIGIN OF SUPERELEMENT OR MODULE BASIC COORDINATE SYSTEM IN SUPERELEMENT OR MODULE
+     BASIC SYSTEM COORDINATES.
+0                                                  OLOAD    RESULTANT
+  SUBCASE/    LOAD
+  DAREA ID    TYPE       T1            T2            T3            R1            R2            R3
+0        1     FX    0.000000E+00     ----          ----          ----       0.000000E+00  0.000000E+00
+               FY       ----       0.000000E+00     ----       0.000000E+00     ----       0.000000E+00
+               FZ       ----          ----       0.000000E+00  0.000000E+00  0.000000E+00     ----
+               MX       ----          ----          ----       0.000000E+00     ----          ----
+               MY       ----          ----          ----          ----       0.000000E+00     ----
+               MZ       ----          ----          ----          ----          ----       0.000000E+00
+             TOTALS  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00
+ *** USER INFORMATION MESSAGE 5010 (LNCILS)
+     STURM SEQUENCE DATA FOR EIGENVALUE EXTRACTION.
+     TRIAL EIGENVALUE = 1.934442D+07, CYCLES = 7.000000D+02 THE STURM COUNT = 7
+
+ TABLE OF SHIFTS:  (LNNRIGL)
+ SHIFT #        SHIFT VALUE         FREQUENCY, CYCLES     # EIGENVALUES BELOW    # NEW EIGENVALUES FOUND
+     1.        1.9344425E+07          7.0000000E+02                 7                        7
+
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    12
+
+0
+0
+
+
+                          E I G E N V A L U E  A N A L Y S I S   S U M M A R Y   (READ MODULE)
+
+
+
+                                     BLOCK SIZE USED ......................     7
+
+                                     NUMBER OF DECOMPOSITIONS .............     1
+
+                                     NUMBER OF ROOTS FOUND ................     7
+
+                                     NUMBER OF SOLVES REQUIRED ............     7
+
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    13
+
+0
+
+                                              R E A L   E I G E N V A L U E S
+                                         (BEFORE AUGMENTATION OF RESIDUAL VECTORS)
+   MODE    EXTRACTION      EIGENVALUE            RADIANS             CYCLES            GENERALIZED         GENERALIZED
+    NO.       ORDER                                                                       MASS              STIFFNESS
+        1         1        1.287842E+04        1.134831E+02        1.806140E+01        1.000000E+00        1.287842E+04
+        2         2        4.964450E+05        7.045886E+02        1.121388E+02        1.000000E+00        4.964450E+05
+        3         3        1.142136E+06        1.068708E+03        1.700901E+02        1.000000E+00        1.142136E+06
+        4         4        1.764048E+06        1.328175E+03        2.113856E+02        1.000000E+00        1.764048E+06
+        5         5        3.793966E+06        1.947810E+03        3.100037E+02        1.000000E+00        3.793966E+06
+        6         6        1.035133E+07        3.217348E+03        5.120569E+02        1.000000E+00        1.035133E+07
+        7         7        1.397167E+07        3.737869E+03        5.949004E+02        1.000000E+00        1.397167E+07
+
+ *** SYSTEM INFORMATION MESSAGE 4159 (DFMSA)
+     THE DECOMPOSITION OF KYY      YIELDS A MAXIMUM MATRIX-TO-FACTOR-DIAGONAL RATIO OF    2.250154E+05
+ *** USER INFORMATION MESSAGE 5458 (REIG)
+     QL HOUSEHOLDER METHOD IS AUTOMATICALLY SELECTED .
+ *** USER INFORMATION MESSAGE 5458 (REIG)
+     QL HOUSEHOLDER METHOD IS AUTOMATICALLY SELECTED .
+ *** USER INFORMATION MESSAGE 5458 (REIG)
+     QL HOUSEHOLDER METHOD IS AUTOMATICALLY SELECTED .
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    14
+
+0
+
+                                              R E A L   E I G E N V A L U E S
+                                         (AFTER AUGMENTATION OF RESIDUAL VECTORS)
+   MODE    EXTRACTION      EIGENVALUE            RADIANS             CYCLES            GENERALIZED         GENERALIZED
+    NO.       ORDER                                                                       MASS              STIFFNESS
+        1         1        1.287842E+04        1.134831E+02        1.806140E+01        1.000000E+00        1.287842E+04
+        2         2        4.964450E+05        7.045886E+02        1.121388E+02        1.000000E+00        4.964450E+05
+        3         3        1.142136E+06        1.068708E+03        1.700901E+02        1.000000E+00        1.142136E+06
+        4         4        1.764048E+06        1.328175E+03        2.113856E+02        1.000000E+00        1.764048E+06
+        5         5        3.793966E+06        1.947810E+03        3.100037E+02        1.000000E+00        3.793966E+06
+        6         6        1.035133E+07        3.217348E+03        5.120569E+02        1.000000E+00        1.035133E+07
+        7         7        1.397167E+07        3.737869E+03        5.949004E+02        1.000000E+00        1.397167E+07
+        8         8        3.540428E+07        5.950150E+03        9.469957E+02        1.000000E+00        3.540428E+07
+        9         9        3.941208E+07        6.277904E+03        9.991595E+02        1.000000E+00        3.941208E+07
+       10        10        5.158303E+07        7.182133E+03        1.143072E+03        1.000000E+00        5.158303E+07
+       11        11        1.107111E+08        1.052194E+04        1.674618E+03        1.000000E+00        1.107111E+08
+       12        12        1.775153E+08        1.332349E+04        2.120499E+03        1.000000E+00        1.775153E+08
+       13        13        4.301810E+08        2.074081E+04        3.301002E+03        1.000000E+00        4.301810E+08
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    15
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    1     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.0345       2.8951853E+01     8.0000000E+01    -6.3718637E-01     1.7591130E+01    -3.5213573E+01     1.1052833E+02
+        0.0334       2.9920535E+01     8.2500000E+01    -6.7535646E-01     1.7553540E+01    -3.7243257E+01     1.1029215E+02
+        0.0324       3.0900414E+01     8.5000000E+01    -7.1639731E-01     1.7511960E+01    -3.9412916E+01     1.1003089E+02
+        0.0314       3.1894050E+01     8.7500000E+01    -7.6073271E-01     1.7465399E+01    -4.1740771E+01     1.0973834E+02
+        0.0304       3.2904877E+01     9.0000000E+01    -8.0888022E-01     1.7412549E+01    -4.4248286E+01     1.0940627E+02
+        0.0295       3.3937552E+01     9.2500000E+01    -8.6148074E-01     1.7351673E+01    -4.6960941E+01     1.0902377E+02
+        0.0286       3.4998469E+01     9.5000000E+01    -9.1934024E-01     1.7280435E+01    -4.9909225E+01     1.0857618E+02
+        0.0277       3.6096530E+01     9.7500000E+01    -9.8349073E-01     1.7195677E+01    -5.3129953E+01     1.0804363E+02
+        0.0268       3.7244337E+01     1.0000000E+02    -1.0552812E+00     1.7093062E+01    -5.6668010E+01     1.0739888E+02
+        0.0260       3.8460100E+01     1.0250000E+02    -1.1365182E+00     1.6966551E+01    -6.0578686E+01     1.0660399E+02
+        0.0251       3.9770770E+01     1.0500000E+02    -1.2296904E+00     1.6807589E+01    -6.4930847E+01     1.0560520E+02
+        0.0243       4.1217464E+01     1.0750000E+02    -1.3383460E+00     1.6603793E+01    -6.9811277E+01     1.0432471E+02
+        0.0233       4.2865325E+01     1.1000000E+02    -1.4677608E+00     1.6336789E+01    -7.5330674E+01     1.0264707E+02
+        0.0223       4.4822683E+01     1.1250000E+02    -1.6262057E+00     1.5978456E+01    -8.1631947E+01     1.0039560E+02
+        0.0211       4.7281650E+01     1.1500000E+02    -1.8275717E+00     1.5484078E+01    -8.8901612E+01     9.7289329E+01
+        0.0198       5.0614624E+01     1.1750000E+02    -2.0974907E+00     1.4778895E+01    -9.7384958E+01     9.2858538E+01
+        0.0180       5.5645323E+01     1.2000000E+02    -2.4902356E+00     1.3728804E+01    -1.0740463E+02     8.6260619E+01
+        0.0155       6.4642458E+01     1.2250000E+02    -3.1497640E+00     1.2064195E+01    -1.1937854E+02     7.5801574E+01
+        0.0114       8.7495850E+01     1.2500000E+02    -4.6836108E+00     9.0949995E+00    -1.3382380E+02     5.7145567E+01
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    16
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    2     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.2261       4.4224536E+00     8.0000000E+01    -7.1452669E-02     1.1516137E+02    -2.5850869E+01     7.2358023E+02
+        0.2200       4.5450298E+00     8.2500000E+01    -7.4569665E-02     1.1555729E+02    -2.7071318E+01     7.2606784E+02
+        0.2144       4.6638653E+00     8.5000000E+01    -7.7803237E-02     1.1602539E+02    -2.8359632E+01     7.2900905E+02
+        0.2093       4.7775084E+00     8.7500000E+01    -8.1116458E-02     1.1659682E+02    -2.9712936E+01     7.3259944E+02
+        0.2048       4.8833806E+00     9.0000000E+01    -8.4357095E-02     1.1732811E+02    -3.1093782E+01     7.3719423E+02
+        0.2010       4.9761890E+00     9.2500000E+01    -8.6896283E-02     1.1833821E+02    -3.2305470E+01     7.4354089E+02
+        0.1983       5.0430399E+00     9.5000000E+01    -8.5034441E-02     1.1992544E+02    -3.2037311E+01     7.5351377E+02
+        0.1963       5.0940605E+00     9.7500000E+01    -5.8770718E-02     1.2184863E+02    -2.2497357E+01     7.6559750E+02
+        0.1918       5.2128251E+00     1.0000000E+02    -2.4204542E-02     1.2212567E+02    -9.2865354E+00     7.6733824E+02
+        0.1866       5.3586675E+00     1.0250000E+02     9.1216530E-04     1.2177193E+02     3.4895594E-01     7.6511559E+02
+        0.1813       5.5150214E+00     1.0500000E+02     2.0132636E-02     1.2120547E+02     7.6660691E+00     7.6155643E+02
+        0.1761       5.6782026E+00     1.0750000E+02     3.5298753E-02     1.2052516E+02     1.3365553E+01     7.5728189E+02
+        0.1710       5.8469847E+00     1.1000000E+02     4.7261845E-02     1.1976801E+02     1.7782851E+01     7.5252463E+02
+        0.1661       6.0208539E+00     1.1250000E+02     5.6412442E-02     1.1895277E+02     2.1081394E+01     7.4740230E+02
+        0.1613       6.1995129E+00     1.1500000E+02     6.2880540E-02     1.1809198E+02     2.3328485E+01     7.4199378E+02
+        0.1567       6.3826421E+00     1.1750000E+02     6.6617021E-02     1.1719727E+02     2.4527460E+01     7.3637217E+02
+        0.1522       6.5696873E+00     1.2000000E+02     6.7429668E-02     1.1628312E+02     2.4633015E+01     7.3062839E+02
+        0.1479       6.7595689E+00     1.2250000E+02     6.5010558E-02     1.1537115E+02     2.3563021E+01     7.2489830E+02
+        0.1439       6.9502344E+00     1.2500000E+02     5.8997619E-02     1.1449610E+02     2.1221449E+01     7.1940019E+02
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    17
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    3     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.2832       3.5305378E+00     8.0000000E+01    -1.2303256E-01     1.4425446E+02    -5.5756971E+01     9.0637750E+02
+        0.2708       3.6927304E+00     8.2500000E+01    -1.2817749E-01     1.4222845E+02    -5.7272758E+01     8.9364769E+02
+        0.2588       3.8640087E+00     8.5000000E+01    -1.3336820E-01     1.4004286E+02    -5.8676356E+01     8.7991521E+02
+        0.2471       4.0464704E+00     8.7500000E+01    -1.3863596E-01     1.3766128E+02    -5.9956681E+01     8.6495135E+02
+        0.2357       4.2434887E+00     9.0000000E+01    -1.4411694E-01     1.3502046E+02    -6.1131420E+01     8.4835857E+02
+        0.2241       4.4614870E+00     9.2500000E+01    -1.5039346E-01     1.3199036E+02    -6.2362145E+01     8.2931990E+02
+        0.2120       4.7163471E+00     9.5000000E+01    -1.6103598E-01     1.2823246E+02    -6.4874013E+01     8.0570829E+02
+        0.1996       5.0092274E+00     9.7500000E+01    -1.9939575E-01     1.2391218E+02    -7.7621095E+01     7.7856318E+02
+        0.1906       5.2472646E+00     1.0000000E+02    -2.4478609E-01     1.2132412E+02    -9.3300453E+01     7.6230194E+02
+        0.1827       5.4727415E+00     1.0250000E+02    -2.7947305E-01     1.1923371E+02    -1.0468606E+02     7.4916749E+02
+        0.1754       5.7028684E+00     1.0500000E+02    -3.0787175E-01     1.1721308E+02    -1.1336939E+02     7.3647150E+02
+        0.1683       5.9429389E+00     1.0750000E+02    -3.3180576E-01     1.1515620E+02    -1.2003865E+02     7.2354774E+02
+        0.1614       6.1963541E+00     1.1000000E+02    -3.5194403E-01     1.1301513E+02    -1.2495685E+02     7.1009499E+02
+        0.1546       6.4663319E+00     1.1250000E+02    -3.6837874E-01     1.1075788E+02    -1.2817965E+02     6.9591231E+02
+        0.1480       6.7565015E+00     1.1500000E+02    -3.8079582E-01     1.0835678E+02    -1.2962779E+02     6.8082572E+02
+        0.1414       7.0712917E+00     1.1750000E+02    -3.8849215E-01     1.0578382E+02    -1.2910747E+02     6.6465933E+02
+        0.1348       7.4163268E+00     1.2000000E+02    -3.9031160E-01     1.0300837E+02    -1.2630887E+02     6.4722067E+02
+        0.1282       7.7988919E+00     1.2250000E+02    -3.8452805E-01     9.9996158E+01    -1.2079841E+02     6.2829439E+02
+        0.1215       8.2283003E+00     1.2500000E+02    -3.6872586E-01     9.6711919E+01    -1.1202978E+02     6.0765891E+02
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    18
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    4     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.4151       2.4093216E+00     8.0000000E+01    -4.7417944E-12     2.1138557E+02    -3.1489657E-09     1.3281747E+03
+        0.4025       2.4846129E+00     8.2500000E+01    -4.7108616E-12     2.1138557E+02    -3.1284236E-09     1.3281747E+03
+        0.3906       2.5599042E+00     8.5000000E+01    -4.6179037E-12     2.1138557E+02    -3.0666915E-09     1.3281747E+03
+        0.3795       2.6351955E+00     8.7500000E+01    -4.7145103E-12     2.1138557E+02    -3.1308467E-09     1.3281747E+03
+        0.3689       2.7104868E+00     9.0000000E+01    -4.6433863E-12     2.1138557E+02    -3.0836141E-09     1.3281747E+03
+        0.3590       2.7857781E+00     9.2500000E+01    -4.3746982E-12     2.1138557E+02    -2.9051818E-09     1.3281747E+03
+        0.3495       2.8610694E+00     9.5000000E+01    -4.3897687E-12     2.1138557E+02    -2.9151899E-09     1.3281747E+03
+        0.3406       2.9363607E+00     9.7500000E+01    -4.4371963E-12     2.1138557E+02    -2.9466860E-09     1.3281747E+03
+        0.3320       3.0116519E+00     1.0000000E+02    -4.3026340E-12     2.1138557E+02    -2.8573249E-09     1.3281747E+03
+        0.3239       3.0869432E+00     1.0250000E+02    -4.2323332E-12     2.1138557E+02    -2.8106390E-09     1.3281747E+03
+        0.3162       3.1622345E+00     1.0500000E+02    -4.1406271E-12     2.1138557E+02    -2.7497381E-09     1.3281747E+03
+        0.3089       3.2375258E+00     1.0750000E+02    -4.0426713E-12     2.1138557E+02    -2.6846869E-09     1.3281747E+03
+        0.3019       3.3128171E+00     1.1000000E+02    -3.9359777E-12     2.1138557E+02    -2.6138331E-09     1.3281747E+03
+        0.2951       3.3881084E+00     1.1250000E+02    -3.9497609E-12     2.1138557E+02    -2.6229863E-09     1.3281747E+03
+        0.2887       3.4633997E+00     1.1500000E+02    -3.8334794E-12     2.1138557E+02    -2.5457652E-09     1.3281747E+03
+        0.2826       3.5386910E+00     1.1750000E+02    -3.7083415E-12     2.1138557E+02    -2.4626627E-09     1.3281747E+03
+        0.2767       3.6139823E+00     1.2000000E+02    -3.4868412E-12     2.1138557E+02    -2.3155672E-09     1.3281747E+03
+        0.2711       3.6892736E+00     1.2250000E+02    -3.8017130E-12     2.1138557E+02    -2.5246696E-09     1.3281747E+03
+        0.2656       3.7645649E+00     1.2500000E+02    -3.5204109E-12     2.1138557E+02    -2.3378604E-09     1.3281747E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    19
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    5     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.6087       1.6428518E+00     8.0000000E+01    -2.2244953E-02     3.1000717E+02    -2.1664721E+01     1.9478325E+03
+        0.5905       1.6935806E+00     8.2500000E+01    -2.2943435E-02     3.1011888E+02    -2.2353036E+01     1.9485344E+03
+        0.5733       1.7442548E+00     8.5000000E+01    -2.3643486E-02     3.1023381E+02    -2.3043610E+01     1.9492565E+03
+        0.5571       1.7948727E+00     8.7500000E+01    -2.4345058E-02     3.1035198E+02    -2.3736420E+01     1.9499990E+03
+        0.5419       1.8454329E+00     9.0000000E+01    -2.5048113E-02     3.1047339E+02    -2.4431452E+01     1.9507618E+03
+        0.5274       1.8959337E+00     9.2500000E+01    -2.5752622E-02     3.1059804E+02    -2.5128700E+01     1.9515450E+03
+        0.5138       1.9463737E+00     9.5000000E+01    -2.6458563E-02     3.1072593E+02    -2.5828170E+01     1.9523486E+03
+        0.5008       1.9967513E+00     9.7500000E+01    -2.7165925E-02     3.1085708E+02    -2.6529870E+01     1.9531726E+03
+        0.4885       2.0470651E+00     1.0000000E+02    -2.7874698E-02     3.1099147E+02    -2.7233818E+01     1.9540170E+03
+        0.4768       2.0973134E+00     1.0250000E+02    -2.8584884E-02     3.1112912E+02    -2.7940036E+01     1.9548819E+03
+        0.4657       2.1474948E+00     1.0500000E+02    -2.9296484E-02     3.1127002E+02    -2.8648552E+01     1.9557672E+03
+        0.4550       2.1976079E+00     1.0750000E+02    -3.0009510E-02     3.1141418E+02    -2.9359399E+01     1.9566730E+03
+        0.4449       2.2476510E+00     1.1000000E+02    -3.0723974E-02     3.1156160E+02    -3.0072614E+01     1.9575993E+03
+        0.4352       2.2976228E+00     1.1250000E+02    -3.1439892E-02     3.1171228E+02    -3.0788237E+01     1.9585460E+03
+        0.4260       2.3475218E+00     1.1500000E+02    -3.2157284E-02     3.1186622E+02    -3.1506312E+01     1.9595133E+03
+        0.4171       2.3973464E+00     1.1750000E+02    -3.2876173E-02     3.1202343E+02    -3.2226885E+01     1.9605010E+03
+        0.4086       2.4470952E+00     1.2000000E+02    -3.3596587E-02     3.1218390E+02    -3.2950009E+01     1.9615093E+03
+        0.4005       2.4967668E+00     1.2250000E+02    -3.4318559E-02     3.1234764E+02    -3.3675740E+01     1.9625381E+03
+        0.3927       2.5463597E+00     1.2500000E+02    -3.5042124E-02     3.1251466E+02    -3.4404138E+01     1.9635875E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    20
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    6     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        0.9902       1.0098877E+00     8.0000000E+01    -3.0806822E-02     5.0430935E+02    -4.8808313E+01     3.1686691E+03
+        0.9596       1.0421551E+00     8.2500000E+01    -3.1799337E-02     5.0396654E+02    -5.0346542E+01     3.1665152E+03
+        0.9307       1.0744911E+00     8.5000000E+01    -3.2798795E-02     5.0361220E+02    -5.1892429E+01     3.1642887E+03
+        0.9034       1.1068982E+00     8.7500000E+01    -3.3805163E-02     5.0324621E+02    -5.3445780E+01     3.1619892E+03
+        0.8777       1.1393790E+00     9.0000000E+01    -3.4818350E-02     5.0286849E+02    -5.5006306E+01     3.1596159E+03
+        0.8533       1.1719362E+00     9.2500000E+01    -3.5838222E-02     5.0247895E+02    -5.6573649E+01     3.1571683E+03
+        0.8302       1.2045726E+00     9.5000000E+01    -3.6864613E-02     5.0207750E+02    -5.8147401E+01     3.1546459E+03
+        0.8082       1.2372907E+00     9.7500000E+01    -3.7897337E-02     5.0166406E+02    -5.9727117E+01     3.1520482E+03
+        0.7873       1.2700934E+00     1.0000000E+02    -3.8936205E-02     5.0123856E+02    -6.1312350E+01     3.1493747E+03
+        0.7675       1.3029909E+00     1.0250000E+02    -3.9979220E-02     5.0079803E+02    -6.2899444E+01     3.1466068E+03
+        0.7485       1.3359712E+00     1.0500000E+02    -4.1030343E-02     5.0034818E+02    -6.4495191E+01     3.1437803E+03
+        0.7304       1.3690447E+00     1.0750000E+02    -4.2087750E-02     4.9988597E+02    -6.6096206E+01     3.1408762E+03
+        0.7132       1.4022145E+00     1.1000000E+02    -4.3151437E-02     4.9941130E+02    -6.7702313E+01     3.1378938E+03
+        0.6966       1.4354834E+00     1.1250000E+02    -4.4221356E-02     4.9892409E+02    -6.9313273E+01     3.1348325E+03
+        0.6808       1.4688546E+00     1.1500000E+02    -4.5297427E-02     4.9842424E+02    -7.0928792E+01     3.1316919E+03
+        0.6656       1.5023312E+00     1.1750000E+02    -4.6379543E-02     4.9791167E+02    -7.2548535E+01     3.1284713E+03
+        0.6511       1.5359163E+00     1.2000000E+02    -4.7467578E-02     4.9738630E+02    -7.4172131E+01     3.1251703E+03
+        0.6371       1.5696132E+00     1.2250000E+02    -4.8561387E-02     4.9684802E+02    -7.5799183E+01     3.1217882E+03
+        0.6237       1.6034251E+00     1.2500000E+02    -4.9660814E-02     4.9629678E+02    -7.7429269E+01     3.1183246E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    21
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    7     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        1.1650       8.5839003E-01     8.0000000E+01    -1.3158861E-02     5.9331516E+02    -2.4527520E+01     3.7279091E+03
+        1.1299       8.8505573E-01     8.2500000E+01    -1.3545416E-02     5.9342174E+02    -2.5252575E+01     3.7285788E+03
+        1.0968       9.1170729E-01     8.5000000E+01    -1.3932643E-02     5.9353129E+02    -2.5979275E+01     3.7292671E+03
+        1.0657       9.3834428E-01     8.7500000E+01    -1.4320442E-02     5.9364384E+02    -2.6707440E+01     3.7299742E+03
+        1.0363       9.6496627E-01     9.0000000E+01    -1.4708724E-02     5.9375940E+02    -2.7436920E+01     3.7307003E+03
+        1.0085       9.9157284E-01     9.2500000E+01    -1.5097411E-02     5.9387800E+02    -2.8167584E+01     3.7314455E+03
+        0.9822       1.0181635E+00     9.5000000E+01    -1.5486438E-02     5.9399965E+02    -2.8899319E+01     3.7322099E+03
+        0.9572       1.0447380E+00     9.7500000E+01    -1.5875739E-02     5.9412436E+02    -2.9632015E+01     3.7329935E+03
+        0.9334       1.0712957E+00     1.0000000E+02    -1.6265251E-02     5.9425215E+02    -3.0365567E+01     3.7337964E+03
+        0.9109       1.0978363E+00     1.0250000E+02    -1.6654918E-02     5.9438303E+02    -3.1099884E+01     3.7346187E+03
+        0.8894       1.1243594E+00     1.0500000E+02    -1.7044697E-02     5.9451697E+02    -3.1834895E+01     3.7354603E+03
+        0.8689       1.1508646E+00     1.0750000E+02    -1.7434546E-02     5.9465400E+02    -3.2570534E+01     3.7363213E+03
+        0.8494       1.1773515E+00     1.1000000E+02    -1.7824429E-02     5.9479412E+02    -3.3306742E+01     3.7372017E+03
+        0.8307       1.2038197E+00     1.1250000E+02    -1.8214312E-02     5.9493732E+02    -3.4043474E+01     3.7381015E+03
+        0.8128       1.2302687E+00     1.1500000E+02    -1.8604169E-02     5.9508362E+02    -3.4780687E+01     3.7390207E+03
+        0.7957       1.2566982E+00     1.1750000E+02    -1.8993975E-02     5.9523301E+02    -3.5518346E+01     3.7399593E+03
+        0.7794       1.2831077E+00     1.2000000E+02    -1.9383702E-02     5.9538550E+02    -3.6256415E+01     3.7409174E+03
+        0.7637       1.3094969E+00     1.2250000E+02    -1.9773324E-02     5.9554108E+02    -3.6994851E+01     3.7418950E+03
+        0.7486       1.3358654E+00     1.2500000E+02    -2.0162814E-02     5.9569977E+02    -3.7733618E+01     3.7428920E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    22
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    8     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        1.8480       5.4112277E-01     8.0000000E+01    -1.2700750E-02     9.4118349E+02    -3.7553771E+01     5.9136302E+03
+        1.7918       5.5808647E-01     8.2500000E+01    -1.3082409E-02     9.4109307E+02    -3.8678548E+01     5.9130622E+03
+        1.7390       5.7505496E-01     8.5000000E+01    -1.3468111E-02     9.4100015E+02    -3.9814958E+01     5.9124783E+03
+        1.6891       5.9202850E-01     8.7500000E+01    -1.3857761E-02     9.4090453E+02    -4.0962694E+01     5.9118775E+03
+        1.6420       6.0900736E-01     9.0000000E+01    -1.4251262E-02     9.4080602E+02    -4.2121448E+01     5.9112586E+03
+        1.5975       6.2599180E-01     9.2500000E+01    -1.4648517E-02     9.4070448E+02    -4.3290914E+01     5.9106206E+03
+        1.5553       6.4298209E-01     9.5000000E+01    -1.5049433E-02     9.4059974E+02    -4.4470792E+01     5.9099625E+03
+        1.5152       6.5997849E-01     9.7500000E+01    -1.5453918E-02     9.4049168E+02    -4.5660791E+01     5.9092835E+03
+        1.4771       6.7698129E-01     1.0000000E+02    -1.5861885E-02     9.4038016E+02    -4.6860629E+01     5.9085828E+03
+        1.4409       6.9399076E-01     1.0250000E+02    -1.6273249E-02     9.4026507E+02    -4.8070037E+01     5.9078597E+03
+        1.4065       7.1100717E-01     1.0500000E+02    -1.6687932E-02     9.4014630E+02    -4.9288753E+01     5.9071134E+03
+        1.3736       7.2803080E-01     1.0750000E+02    -1.7105861E-02     9.4002376E+02    -5.0516544E+01     5.9063435E+03
+        1.3422       7.4506189E-01     1.1000000E+02    -1.7527001E-02     9.3989742E+02    -5.1753287E+01     5.9055496E+03
+        1.3122       7.6210064E-01     1.1250000E+02    -1.7951331E-02     9.3976727E+02    -5.2998899E+01     5.9047319E+03
+        1.2835       7.7914726E-01     1.1500000E+02    -1.8378825E-02     9.3963333E+02    -5.4253285E+01     5.9038903E+03
+        1.2560       7.9620197E-01     1.1750000E+02    -1.8809455E-02     9.3949559E+02    -5.5516340E+01     5.9030249E+03
+        1.2296       8.1326497E-01     1.2000000E+02    -1.9243188E-02     9.3935404E+02    -5.6787950E+01     5.9021355E+03
+        1.2043       8.3033648E-01     1.2250000E+02    -1.9679991E-02     9.3920868E+02    -5.8067998E+01     5.9012221E+03
+        1.1801       8.4741671E-01     1.2500000E+02    -2.0119828E-02     9.3905950E+02    -5.9356360E+01     5.9002849E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    23
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =    9     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        1.9540       5.1177125E-01     8.0000000E+01    -1.5565822E-02     9.9516301E+02    -4.8664936E+01     6.2527936E+03
+        1.8950       5.2770843E-01     8.2500000E+01    -1.5968984E-02     9.9526799E+02    -4.9930648E+01     6.2534532E+03
+        1.8395       5.4363970E-01     8.5000000E+01    -1.6373751E-02     9.9537764E+02    -5.1201882E+01     6.2541422E+03
+        1.7871       5.5956496E-01     8.7500000E+01    -1.6779796E-02     9.9549175E+02    -5.2477631E+01     6.2548591E+03
+        1.7377       5.7548408E-01     9.0000000E+01    -1.7186838E-02     9.9561015E+02    -5.3757018E+01     6.2556031E+03
+        1.6909       5.9139697E-01     9.2500000E+01    -1.7594627E-02     9.9573268E+02    -5.5039274E+01     6.2563730E+03
+        1.6466       6.0730350E-01     9.5000000E+01    -1.8002945E-02     9.9585922E+02    -5.6323727E+01     6.2571680E+03
+        1.6046       6.2320355E-01     9.7500000E+01    -1.8411601E-02     9.9598963E+02    -5.7609783E+01     6.2579874E+03
+        1.5647       6.3909703E-01     1.0000000E+02    -1.8820423E-02     9.9612382E+02    -5.8896918E+01     6.2588306E+03
+        1.5268       6.5498379E-01     1.0250000E+02    -1.9229259E-02     9.9626170E+02    -6.0184667E+01     6.2596969E+03
+        1.4906       6.7086373E-01     1.0500000E+02    -1.9637976E-02     9.9640319E+02    -6.1472616E+01     6.2605859E+03
+        1.4562       6.8673672E-01     1.0750000E+02    -2.0046452E-02     9.9654821E+02    -6.2760399E+01     6.2614971E+03
+        1.4233       7.0260264E-01     1.1000000E+02    -2.0454580E-02     9.9669672E+02    -6.4047688E+01     6.2624302E+03
+        1.3919       7.1846137E-01     1.1250000E+02    -2.0862263E-02     9.9684865E+02    -6.5334190E+01     6.2633848E+03
+        1.3618       7.3431275E-01     1.1500000E+02    -2.1269409E-02     9.9700399E+02    -6.6619627E+01     6.2643608E+03
+        1.3331       7.5015660E-01     1.1750000E+02    -2.1675924E-02     9.9716276E+02    -6.7903717E+01     6.2653584E+03
+        1.3055       7.6599275E-01     1.2000000E+02    -2.2081720E-02     9.9732501E+02    -6.9186200E+01     6.2663779E+03
+        1.2791       7.8182100E-01     1.2250000E+02    -2.2486718E-02     9.9749076E+02    -7.0466844E+01     6.2674193E+03
+        1.2537       7.9764115E-01     1.2500000E+02    -2.2890847E-02     9.9766005E+02    -7.1745442E+01     6.2684830E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    24
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =   10     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        2.2444       4.4555012E-01     8.0000000E+01    -1.0492357E-12     1.1430719E+03    -3.7678750E-09     7.1821325E+03
+        2.1764       4.5947356E-01     8.2500000E+01    -7.6163206E-13     1.1430719E+03    -2.7350712E-09     7.1821325E+03
+        2.1124       4.7339700E-01     8.5000000E+01    -1.9048343E-12     1.1430719E+03    -6.8403862E-09     7.1821325E+03
+        2.0520       4.8732044E-01     8.7500000E+01    -1.0161468E-12     1.1430719E+03    -3.6490503E-09     7.1821325E+03
+        1.9950       5.0124388E-01     9.0000000E+01    -9.0927428E-13     1.1430719E+03    -3.2652642E-09     7.1821325E+03
+        1.9411       5.1516732E-01     9.2500000E+01    -1.1577816E-12     1.1430719E+03    -4.1576704E-09     7.1821325E+03
+        1.8900       5.2909077E-01     9.5000000E+01    -8.3372220E-13     1.1430719E+03    -2.9939517E-09     7.1821325E+03
+        1.8416       5.4301421E-01     9.7500000E+01    -9.3898749E-13     1.1430719E+03    -3.3719663E-09     7.1821325E+03
+        1.7955       5.5693765E-01     1.0000000E+02    -9.3841800E-13     1.1430719E+03    -3.3699212E-09     7.1821325E+03
+        1.7517       5.7086109E-01     1.0250000E+02    -6.8811179E-13     1.1430719E+03    -2.4710550E-09     7.1821325E+03
+        1.7100       5.8478453E-01     1.0500000E+02    -1.3326494E-12     1.1430719E+03    -4.7856322E-09     7.1821325E+03
+        1.6703       5.9870797E-01     1.0750000E+02    -1.1544013E-12     1.1430719E+03    -4.1455315E-09     7.1821325E+03
+        1.6323       6.1263141E-01     1.1000000E+02    -1.0141301E-12     1.1430719E+03    -3.6418084E-09     7.1821325E+03
+        1.5960       6.2655485E-01     1.1250000E+02    -1.0087502E-12     1.1430719E+03    -3.6224887E-09     7.1821325E+03
+        1.5613       6.4047829E-01     1.1500000E+02    -1.0786887E-12     1.1430719E+03    -3.8736424E-09     7.1821325E+03
+        1.5281       6.5440174E-01     1.1750000E+02    -1.1848001E-12     1.1430719E+03    -4.2546955E-09     7.1821325E+03
+        1.4963       6.6832518E-01     1.2000000E+02    -1.1872206E-12     1.1430719E+03    -4.2633878E-09     7.1821325E+03
+        1.4657       6.8224862E-01     1.2250000E+02    -1.3000299E-12     1.1430719E+03    -4.6684934E-09     7.1821325E+03
+        1.4364       6.9617206E-01     1.2500000E+02    -1.2905314E-12     1.1430719E+03    -4.6343837E-09     7.1821325E+03
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    25
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =   11     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        3.2881       3.0412657E-01     8.0000000E+01     9.1474453E-15     1.6746180E+03     4.8124413E-11     1.0521935E+04
+        3.1885       3.1363052E-01     8.2500000E+01    -2.2826572E-14     1.6746180E+03    -1.2008986E-10     1.0521935E+04
+        3.0947       3.2313448E-01     8.5000000E+01    -7.5186263E-14     1.6746180E+03    -3.9555249E-10     1.0521935E+04
+        3.0063       3.3263843E-01     8.7500000E+01     1.2963180E-12     1.6746180E+03     6.8198867E-09     1.0521935E+04
+        2.9228       3.4214239E-01     9.0000000E+01    -5.0239146E-14     1.6746180E+03    -2.6430652E-10     1.0521935E+04
+        2.8438       3.5164634E-01     9.2500000E+01     2.2859651E-14     1.6746180E+03     1.2026388E-10     1.0521935E+04
+        2.7689       3.6115030E-01     9.5000000E+01     7.3381823E-14     1.6746180E+03     3.8605939E-10     1.0521935E+04
+        2.6979       3.7065425E-01     9.7500000E+01    -5.4869297E-14     1.6746180E+03    -2.8866559E-10     1.0521935E+04
+        2.6305       3.8015821E-01     1.0000000E+02    -5.7053484E-15     1.6746180E+03    -3.0015653E-11     1.0521935E+04
+        2.5663       3.8966216E-01     1.0250000E+02    -9.1769017E-14     1.6746180E+03    -4.8279382E-10     1.0521935E+04
+        2.5052       3.9916612E-01     1.0500000E+02    -5.5922007E-14     1.6746180E+03    -2.9420387E-10     1.0521935E+04
+        2.4470       4.0867007E-01     1.0750000E+02     1.3716082E-14     1.6746180E+03     7.2159863E-11     1.0521935E+04
+        2.3913       4.1817403E-01     1.1000000E+02    -9.1317607E-15     1.6746180E+03    -4.8041897E-11     1.0521935E+04
+        2.3382       4.2767798E-01     1.1250000E+02    -2.7469735E-14     1.6746180E+03    -1.4451738E-10     1.0521935E+04
+        2.2874       4.3718194E-01     1.1500000E+02    -2.2852971E-14     1.6746180E+03    -1.2022874E-10     1.0521935E+04
+        2.2387       4.4668589E-01     1.1750000E+02     2.7432346E-14     1.6746180E+03     1.4432068E-10     1.0521935E+04
+        2.1921       4.5618985E-01     1.2000000E+02    -3.6681952E-14     1.6746180E+03    -1.9298256E-10     1.0521935E+04
+        2.1473       4.6569380E-01     1.2250000E+02     9.1789598E-14     1.6746180E+03     4.8290210E-10     1.0521935E+04
+        2.1044       4.7519776E-01     1.2500000E+02    -3.6549791E-14     1.6746180E+03    -1.9228726E-10     1.0521935E+04
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    26
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =   12     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        4.1433       2.4135211E-01     8.0000000E+01    -6.1340796E-03     2.1101776E+03    -4.0664767E+01     1.3258637E+04
+        4.0178       2.4889150E-01     8.2500000E+01    -6.1805450E-03     2.1102019E+03    -4.0973272E+01     1.3258789E+04
+        3.8997       2.5642957E-01     8.5000000E+01    -6.2303971E-03     2.1102356E+03    -4.1304422E+01     1.3259001E+04
+        3.7884       2.6396638E-01     8.7500000E+01    -6.2837300E-03     2.1102775E+03    -4.1658819E+01     1.3259265E+04
+        3.6832       2.7150199E-01     9.0000000E+01    -6.3405862E-03     2.1103263E+03    -4.2036728E+01     1.3259571E+04
+        3.5838       2.7903647E-01     9.2500000E+01    -6.4009697E-03     2.1103811E+03    -4.2438158E+01     1.3259915E+04
+        3.4896       2.8656989E-01     9.5000000E+01    -6.4648546E-03     2.1104408E+03    -4.2862925E+01     1.3260290E+04
+        3.4002       2.9410232E-01     9.7500000E+01    -6.5321933E-03     2.1105046E+03    -4.3310699E+01     1.3260691E+04
+        3.3153       3.0163380E-01     1.0000000E+02    -6.6029204E-03     2.1105717E+03    -4.3781038E+01     1.3261113E+04
+        3.2345       3.0916442E-01     1.0250000E+02    -6.6769595E-03     2.1106415E+03    -4.4273422E+01     1.3261552E+04
+        3.1576       3.1669423E-01     1.0500000E+02    -6.7542247E-03     2.1107134E+03    -4.4787275E+01     1.3262003E+04
+        3.0843       3.2422331E-01     1.0750000E+02    -6.8346242E-03     2.1107867E+03    -4.5321979E+01     1.3262464E+04
+        3.0143       3.3175172E-01     1.1000000E+02    -6.9180630E-03     2.1108610E+03    -4.5876895E+01     1.3262931E+04
+        2.9474       3.3927951E-01     1.1250000E+02    -7.0044337E-03     2.1109357E+03    -4.6451304E+01     1.3263400E+04
+        2.8835       3.4680670E-01     1.1500000E+02    -7.0935519E-03     2.1110109E+03    -4.7043985E+01     1.3263873E+04
+        2.8222       3.5433327E-01     1.1750000E+02    -7.1852084E-03     2.1110866E+03    -4.7653554E+01     1.3264348E+04
+        2.7635       3.6185920E-01     1.2000000E+02    -7.2792131E-03     2.1111629E+03    -4.8278754E+01     1.3264828E+04
+        2.7072       3.6938447E-01     1.2250000E+02    -7.3753935E-03     2.1112399E+03    -4.8918445E+01     1.3265311E+04
+        2.6532       3.7690906E-01     1.2500000E+02    -7.4735924E-03     2.1113175E+03    -4.9571589E+01     1.3265799E+04
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    27
+
+0
+0                                                       FLUTTER  SUMMARY
+                         CONFIGURATION = AEROSG2D     XY-SYMMETRY = ASYMMETRIC     XZ-SYMMETRY = SYMMETRIC
+       POINT =   13     MACH NUMBER =  0.3000     DENSITY RATIO =  1.0000E+00     METHOD = PK
+
+
+       KFREQ            1./KFREQ         VELOCITY            DAMPING         FREQUENCY            COMPLEX   EIGENVALUE
+        6.4815       1.5428524E-01     8.0000000E+01    -1.2170388E-12     3.3010017E+03    -1.2621182E-08     2.0740805E+04
+        6.2851       1.5910665E-01     8.2500000E+01    -1.1878640E-12     3.3010017E+03    -1.2318628E-08     2.0740805E+04
+        6.1002       1.6392806E-01     8.5000000E+01    -1.2168910E-12     3.3010017E+03    -1.2619650E-08     2.0740805E+04
+        5.9259       1.6874948E-01     8.7500000E+01    -1.2560023E-12     3.3010017E+03    -1.3025250E-08     2.0740805E+04
+        5.7613       1.7357089E-01     9.0000000E+01     2.3026975E-12     3.3010017E+03     2.3879900E-08     2.0740805E+04
+        5.6056       1.7839230E-01     9.2500000E+01    -1.3753395E-12     3.3010017E+03    -1.4262824E-08     2.0740805E+04
+        5.4581       1.8321372E-01     9.5000000E+01    -1.4663499E-12     3.3010017E+03    -1.5206639E-08     2.0740805E+04
+        5.3182       1.8803513E-01     9.7500000E+01    -1.3697688E-12     3.3010017E+03    -1.4205054E-08     2.0740805E+04
+        5.1852       1.9285654E-01     1.0000000E+02    -1.4263823E-12     3.3010017E+03    -1.4792159E-08     2.0740805E+04
+        5.0587       1.9767796E-01     1.0250000E+02    -1.3607562E-12     3.3010017E+03    -1.4111590E-08     2.0740805E+04
+        4.9383       2.0249937E-01     1.0500000E+02    -1.5653766E-12     3.3010017E+03    -1.6233586E-08     2.0740805E+04
+        4.8234       2.0732078E-01     1.0750000E+02    -1.5071228E-12     3.3010017E+03    -1.5629470E-08     2.0740805E+04
+        4.7138       2.1214220E-01     1.1000000E+02    -1.4834671E-12     3.3010017E+03    -1.5384152E-08     2.0740805E+04
+        4.6091       2.1696361E-01     1.1250000E+02    -1.6002701E-12     3.3010017E+03    -1.6595445E-08     2.0740805E+04
+        4.5089       2.2178503E-01     1.1500000E+02    -1.6257847E-12     3.3010017E+03    -1.6860041E-08     2.0740805E+04
+        4.4129       2.2660644E-01     1.1750000E+02    -1.6168916E-12     3.3010017E+03    -1.6767817E-08     2.0740805E+04
+        4.3210       2.3142785E-01     1.2000000E+02    -1.6310834E-12     3.3010017E+03    -1.6914991E-08     2.0740805E+04
+        4.2328       2.3624927E-01     1.2250000E+02    -1.7163071E-12     3.3010017E+03    -1.7798796E-08     2.0740805E+04
+        4.1482       2.4107068E-01     1.2500000E+02    -1.7450361E-12     3.3010017E+03    -1.8096727E-08     2.0740805E+04
+ *** USER INFORMATION MESSAGE 4110 (OUTPX2)
+                                 END-OF-DATA SIMULATION ON FORTRAN UNIT    12
+                                 (MAXIMUM SIZE OF FORTRAN RECORDS WRITTEN =      1 WORDS.)
+                                       (NUMBER OF FORTRAN RECORDS WRITTEN =      1 RECORDS.)
+                                       (TOTAL DATA WRITTEN FOR EOF MARKER =      1 WORDS.)
+1    F5 AERO PANEL CHECK 20X12 MACH 0.30                                   DECEMBER   9, 2026  MSC Nastran  5/13/24   PAGE    28
+
+0
+ * * * *  D B D I C T   P R I N T  * * * *      SUBDMAP = PRTSUM  ,  DMAP STATEMENT NO.     75
+
+
+
+0                                   * * * *  A N A L Y S I S  S U M M A R Y  T A B L E  * * * *
+0 SEID  PEID PROJ VERS APRCH      SEMG SEMR SEKR SELG SELR MODES DYNRED SOLLIN SOLNL LOOPID DESIGN CYCLE SENSITIVITY
+ -------------------------------------------------------------------------------------------------------------------
+     0     0    1    1 '        '    T    T    T    T    T     T      F      T     F     -1            0           F
+0SEID = SUPERELEMENT ID.
+ PEID = PRIMARY SUPERELEMENT ID OF IMAGE SUPERELEMENT.
+ PROJ = PROJECT ID NUMBER.
+ VERS = VERSION ID.
+ APRCH = BLANK FOR STRUCTURAL ANALYSIS.  HEAT FOR HEAT TRANSFER ANALYSIS.
+ SEMG = STIFFNESS AND MASS MATRIX GENERATION STEP.
+ SEMR = MASS MATRIX REDUCTION STEP (INCLUDES EIGENVALUE SOLUTION FOR MODES).
+ SEKR = STIFFNESS MATRIX REDUCTION STEP.
+ SELG = LOAD MATRIX GENERATION STEP.
+ SELR = LOAD MATRIX REDUCTION STEP.
+ MODES = T (TRUE) IF NORMAL MODES OR BUCKLING MODES CALCULATED.
+ DYNRED = T (TRUE) MEANS GENERALIZED DYNAMIC AND/OR COMPONENT MODE REDUCTION PERFORMED.
+ SOLLIN = T (TRUE) IF LINEAR SOLUTION EXISTS IN DATABASE.
+ LOOPID = THE LAST LOOPID VALUE USED IN THE NONLINEAR ANALYSIS.  USEFUL FOR RESTARTS.
+ SOLNL = T (TRUE) IF NONLINEAR SOLUTION EXISTS IN DATABASE.
+ DESIGN CYCLE = THE LAST DESIGN CYCLE (ONLY VALID IN OPTIMIZATION).
+ SENSITIVITY = SENSITIVITY MATRIX GENERATION FLAG.
+
+ No PARAM values were set in the Control File.
+
+1                                        * * * END OF JOB * * *
+
+
+ No Symbolic Replacement variables or values were specified.
+

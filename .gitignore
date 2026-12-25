@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# written by nastran/expand.py
+nastran/expanded/
+
+# Nastran's scratch and binary files: the ones worth keeping are in the release
+*.op2
+*.op2.*
+*.h5
+*.xdb
+*.f04
+*.log
+*.DBALL
+*.MASTER
+*.db
+*.db.jou
+*.tar.xz
+flutter_binary/
