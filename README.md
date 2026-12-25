@@ -159,7 +159,7 @@ The 80–125 m/s case was built twice: as a text deck, and by hand through the F
 means: import the mesh, draw the flat plate, spline it, set the Mach and k pairs, set up the flutter
 subcase, run. Patran picked a different spline card and I typed a different list of k values.
 The flutter speed came out at 102.025 m/s both ways. [patran/](patran) has the steps, the deck Patran wrote and an
-excerpt of its journal, wrong turns included. The database itself is in the release.
+excerpt of its journal, wrong turns included. The database itself is in the [release](https://github.com/sammyjankis19302/naca0008-wing-flutter/releases/tag/data-v1).
 
 ## A kick (SOL 146)
 
@@ -300,7 +300,7 @@ To run the decks in Nastran, see [nastran/README.md](nastran/README.md).
 ## Files too large for the repository
 
 Nastran's binary results (`.op2`, for Patran, HyperView or pyNastran), the Patran database and the full 40 MB printout of its
-run are in this repository's **release** (`data-v1`). Nothing in `analysis/` needs them. [data/README.md](data/README.md) lists them with checksums.
+run are in this repository's **[release](https://github.com/sammyjankis19302/naca0008-wing-flutter/releases/tag/data-v1)** (`data-v1`). Nothing in `analysis/` needs them. [data/README.md](data/README.md) lists them with checksums.
 
 ---
 

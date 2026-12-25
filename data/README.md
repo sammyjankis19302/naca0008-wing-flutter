@@ -12,7 +12,7 @@
 
 ## In the release (`data-v1`)
 
-`naca0008-flutter_binary.tar.xz` (19 MB, 127 MB unpacked):
+[`naca0008-flutter_binary.tar.xz`](https://github.com/sammyjankis19302/naca0008-wing-flutter/releases/download/data-v1/naca0008-flutter_binary.tar.xz) (19 MB, 127 MB unpacked):
 
 | files | what |
 |---|---|
@@ -22,7 +22,7 @@
 | `flutter_gui.db`, `flutter_gui.db.jou` | the Patran database, and the journal of every command that built it |
 | `flutter_gui.op2`, `flutter_gui_full.f06` | the run that Patran started, with its complete 40 MB printout |
 
-`.op2` is Nastran's binary format. Patran, HyperView and pyNastran open it. The fingerprints of the files are in [`release.sha256`](release.sha256):
+`.op2` is Nastran's binary format. Patran, HyperView and pyNastran open it. The fingerprints of the files are in [`release.sha256`](release.sha256). With the download in the main folder of this repository:
 
 ```bash
 tar -xJf naca0008-flutter_binary.tar.xz && cd flutter_binary && sha256sum -c ../data/release.sha256
